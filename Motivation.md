@@ -5,10 +5,10 @@ We want to reduce the amount of decisions that a developer has to make by offeri
 * 🗄Recommend serverless lambda functions, but support all platforms: Netlify, AWS, Google Cloud functions
 * 🔨A local development server that matches the experience you'll get with Netlify's Lambda functions. A single file is a mapped to a route, and has a handler.
 * 📦Recommend GraphQL and `nexus-prisma`
-* TypeScript?
-* Co-opt serverless' tools for deploying lambda functions.
-* Solution to self-host on an environment that isn't serverless.
-* Middleware?
+* Should we use TypeScript?
+* Co-opt serverless SDK for deploying lambda functions
+* Solution to self-host on an environment that isn't serverless (probably just our dev-server with some performance tweaks.)
+* Middleware
 
 ## Building the frontend
 
