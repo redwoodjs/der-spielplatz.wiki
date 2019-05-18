@@ -24,6 +24,6 @@ We want to reduce the amount of decisions that a developer has to make when buil
 * Handling authentication.
 
 
-## Questions
+## Other
 
 * Should we use TypeScript?
