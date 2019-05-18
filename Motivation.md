@@ -12,11 +12,15 @@ We want to reduce the amount of decisions that a developer has to make by offeri
 
 ## Building the frontend
 
-* Document and provide generators to help people build components.
-* Should we recommend `gatsby` and offer conventions on top of that.
-* Ability to create pages and routes, and mark which can be preloaded. Each page is a separate bundle.
-* a11y
-* Make it easy to chat with the GraphQL backend.
+* Document and provide generators that help people build components:
+  * directory name components
+  * styled-components
+  * components/ sub components.
+* Could we recommend `gatsby` and offer conventions on top of that?
+* Ability to create pages and routes and mark those which can be preloaded. Each page is code-split and a seperate bundle.
+* Make it super easy to chat with the GraphQL backend: Loading and error handling.
+* Handling authentication.
+
 
 
 
